@@ -1,6 +1,4 @@
-from pathlib import Path
 
-readme = """# DesX Enterprise Network Security Design
 
 A Cisco Packet Tracer enterprise network security project for **DesX Zolutions Ltd**, a medium-sized architectural firm requiring secure connectivity across multiple departments and shared services.
 
@@ -125,38 +123,5 @@ The implementation was verified using Packet Tracer testing and command-line che
 - ACL-based allowed and denied ping tests.
 - Simulated internet access from internal hosts.
 
-## Recommended Repository Structure
 
-```text
-desx-enterprise-network-security/
-│
-├── README.md
-├── LICENSE
-├── .gitignore
-│
-├── packet-tracer/
-│   └── DesX_Enterprise_Network_Simulation.pkt
-│
-├── report/
-│   └── DesX_Network_Security_Assessment_Report.docx
-│
-├── configs/
-│   ├── edge-router-config.txt
-│   ├── internal-distribution-router-config.txt
-│   ├── internal-router-1-config.txt
-│   ├── internal-router-2-config.txt
-│   ├── internal-router-3-config.txt
-│   └── switch-configs/
-│
-├── evidence/
-│   ├── topology.png
-│   ├── ospf-verification.png
-│   ├── dhcp-verification.png
-│   ├── aaa-ssh-verification.png
-│   ├── zbf-verification.png
-│   └── acl-verification.png
-│
-└── docs/
-    ├── ip-addressing-scheme.md
-    ├── access-control-policy.md
-    └── implementation-summary.md
+
